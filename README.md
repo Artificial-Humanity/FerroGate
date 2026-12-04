@@ -1,5 +1,9 @@
 # FerroGate (`fl-gate`)
 
+<p align="center">
+  <img src="docs/assets/ferrogate-hero.jpg" alt="FerroGate vault and credential gateway illustration" width="100%" />
+</p>
+
 **Zero-knowledge AES-256-GCM agent secrets vault, outbound HTTP credential proxy (`{{FERROGATE:KEY}}`), declarative API-to-MCP gateway, local MCP Registry `v0.1`, and inbound/outbound event bridge.**
 
 `FerroGate` is an independent sub-product of the [FerroLoop](https://github.com/Artificial-Humanity/FerroLoop) suite. It can be used standalone as a Rust library (`fl-gate`) or through `fl vault` and `fl gateway` in the `FerroLoop` CLI and [FerroDeck](https://github.com/Artificial-Humanity/FerroDeck).
